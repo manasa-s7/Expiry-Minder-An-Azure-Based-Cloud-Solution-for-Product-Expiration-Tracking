@@ -1,0 +1,24 @@
+const { TableClient } = require('@azure/data-tables');
+
+module.exports = async function (context, req) {
+  try {
+    const body = req.body || {};
+    const partitionKey = body.partitionKey;
+    const rowKey = body.rowKey;
+    if (!partitionKey || !rowKey) {
+      context.res = { status: 400, body: { error: 'partitionKey and rowKey required' } };
+      return;
+    }
+    const conn = process.env.AZURE_STORAGE_CONNECTION_STRING || process.env.AzureWebJobsStorage;
+    const accountNameMatch = conn.match(/AccountName=([^;]+)/i);
+    const accountName = accountNameMatch ? accountNameMatch[1] : null;
+    const tableName = process.env.TABLE_EXPIRIES || process.env.TABLE_NAME || 'expiries';
+  const tableClient = TableClient.fromConnectionString(conn, tableName);
+
+    await tableClient.deleteEntity(partitionKey, rowKey);
+    context.res = { body: { success: true } };
+  } catch (err) {
+    context.log('DeleteExpiry error', err);
+    context.res = { status: 500, body: { error: err.message || err } };
+  }
+};

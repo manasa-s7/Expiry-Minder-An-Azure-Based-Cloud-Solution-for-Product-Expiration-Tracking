@@ -1,0 +1,17 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "<your-storage-connection-string>",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "STORAGE_CONTAINER_INCOMING": "incoming",
+    "TABLE_EXPIRIES": "expiries",
+    "TABLE_USERS": "users",
+    "USE_MOCK_OCR": "true",
+    "AZURE_STORAGE_ACCOUNT": "<storage-account-name>",
+    "AZURE_STORAGE_KEY": "<storage-account-key>",
+    "AZURE_STORAGE_CONNECTION_STRING": "<optional-storage-connection-string>",
+    "DOCUMENT_INTELLIGENCE_ENDPOINT": "<optional-doc-intel-endpoint>",
+    "DOCUMENT_INTELLIGENCE_KEY": "<optional-doc-intel-key>",
+    "COMMUNICATION_CONNECTION_STRING": "<optional-communication-connection-string>"
+  }
+}

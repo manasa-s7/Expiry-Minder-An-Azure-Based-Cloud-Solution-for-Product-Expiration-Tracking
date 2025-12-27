@@ -1,0 +1,5 @@
+/api/local.settings.json
+node_modules/
+/.venv
+dist/
+/.env

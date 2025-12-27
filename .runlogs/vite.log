@@ -1,0 +1,11 @@
+
+> dev
+> vite --host 127.0.0.1 --port 5173
+
+
+  VITE v4.5.14  ready in 717 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+6:01:13 PM [vite] hmr update /src/pages/Login.jsx
+6:01:16 PM [vite] hmr update /src/pages/Login.jsx
+6:01:17 PM [vite] hmr update /src/pages/Login.jsx

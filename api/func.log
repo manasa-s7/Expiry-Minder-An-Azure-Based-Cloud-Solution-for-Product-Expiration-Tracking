@@ -1,0 +1,1008 @@
+nohup: ignoring input
+'local.settings.json' found in root directory (/home/tempadmin/Music/Expiry-Minder-Full/api).
+Resolving worker runtime to 'node'.
+Selected out-of-process host.
+
+
+                  %%%%%%
+                 %%%%%%
+            @   %%%%%%    @
+          @@   %%%%%%      @@
+       @@@    %%%%%%%%%%%    @@@
+     @@      %%%%%%%%%%        @@
+       @@         %%%%       @@
+         @@      %%%       @@
+           @@    %%      @@
+                %%
+                %
+
+
+Azure Functions Core Tools
+Core Tools Version:       4.5.0+e74aae22c9630777c9f58354f290a6e214218546 (64-bit)
+Function Runtime Version: 4.1044.400.25520
+
+[2025-12-24T20:16:04.092Z] Building host: version spec: , startup suppressed: 'False', configuration suppressed: 'False', startup operation id: '808906be-2f0b-4fdd-8c75-643af3a4d96d'
+[2025-12-24T20:16:04.186Z] Reading host configuration file '/home/tempadmin/Music/Expiry-Minder-Full/api/host.json'
+[2025-12-24T20:16:04.189Z] Host configuration file read:
+[2025-12-24T20:16:04.189Z] {
+[2025-12-24T20:16:04.189Z]   "version": "2.0",
+[2025-12-24T20:16:04.189Z]   "isDefaultHostConfig": true,
+[2025-12-24T20:16:04.189Z]   "extensionBundle": {
+[2025-12-24T20:16:04.189Z]     "id": "Microsoft.Azure.Functions.ExtensionBundle",
+[2025-12-24T20:16:04.189Z]     "version": "[4.*, 5.0.0)"
+[2025-12-24T20:16:04.189Z]   }
+[2025-12-24T20:16:04.189Z] }
+[2025-12-24T20:16:04.229Z] Looking for extension bundle Microsoft.Azure.Functions.ExtensionBundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle
+[2025-12-24T20:16:04.230Z] Applying platform release channel configuration LATEST. Bundle version 4.30.0 will be used
+[2025-12-24T20:16:04.230Z] Found a matching extension bundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0
+[2025-12-24T20:16:04.296Z] Loading functions metadata
+[2025-12-24T20:16:04.298Z] Worker indexing is enabled
+[2025-12-24T20:16:04.302Z] Fetching metadata for workerRuntime: node
+[2025-12-24T20:16:04.302Z] Reading functions metadata (Worker)
+[2025-12-24T20:16:04.605Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b connecting on 127.0.0.1:45471
+[2025-12-24T20:16:06.905Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received WorkerInitRequest
+[2025-12-24T20:16:06.912Z] Node.js v18 reached EOL on 2025-04. Please upgrade to a supported version: https://aka.ms/functions-nodejs-supported-versions
+[2025-12-24T20:16:07.069Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionsMetadataRequest
+[2025-12-24T20:16:07.085Z] Reading functions metadata (Host)
+[2025-12-24T20:16:07.104Z] 10 functions found (Host)
+[2025-12-24T20:16:07.112Z] 10 functions loaded
+[2025-12-24T20:16:07.118Z] Looking for extension bundle Microsoft.Azure.Functions.ExtensionBundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle
+[2025-12-24T20:16:07.118Z] Applying platform release channel configuration LATEST. Bundle version 4.30.0 will be used
+[2025-12-24T20:16:07.118Z] Found a matching extension bundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0
+[2025-12-24T20:16:07.119Z] Fetching information on versions of extension bundle Microsoft.Azure.Functions.ExtensionBundle available on https://cdn.functions.azure.com/public/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/index.json
+[2025-12-24T20:16:07.288Z] Applying platform release channel configuration LATEST. Bundle version 4.30.0 will be used
+[2025-12-24T20:16:07.288Z] Skipping bundle download since it already exists at path /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0
+[2025-12-24T20:16:07.291Z] Loading extension bundle from /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0/bin
+[2025-12-24T20:16:07.291Z] Script Startup resetting load context with base path: '/home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0/bin'.
+[2025-12-24T20:16:07.306Z] Loading startup extension 'EventGrid'
+[2025-12-24T20:16:07.382Z] Loaded extension 'EventGrid' (3.5.0.0)
+[2025-12-24T20:16:07.401Z] Reading host configuration file '/home/tempadmin/Music/Expiry-Minder-Full/api/host.json'
+[2025-12-24T20:16:07.401Z] Host configuration file read:
+[2025-12-24T20:16:07.409Z] {
+[2025-12-24T20:16:07.409Z]   "version": "2.0",
+[2025-12-24T20:16:07.409Z]   "isDefaultHostConfig": true,
+[2025-12-24T20:16:07.409Z]   "extensionBundle": {
+[2025-12-24T20:16:07.409Z]     "id": "Microsoft.Azure.Functions.ExtensionBundle",
+[2025-12-24T20:16:07.409Z]     "version": "[4.*, 5.0.0)"
+[2025-12-24T20:16:07.409Z]   }
+[2025-12-24T20:16:07.410Z] }
+[2025-12-24T20:16:07.511Z] Starting host metrics provider.
+[2025-12-24T20:16:07.712Z] Initializing Warmup Extension.
+[2025-12-24T20:16:07.763Z] Resolved secret storage provider BlobStorageSecretsRepository
+[2025-12-24T20:16:08.266Z] registered EventGrid Endpoint = http://localhost:7072/runtime/webhooks/eventgrid
+[2025-12-24T20:16:08.307Z] Initializing Host. OperationId: '808906be-2f0b-4fdd-8c75-643af3a4d96d'.
+[2025-12-24T20:16:08.318Z] Host initialization: ConsecutiveErrors=0, StartupCount=1, OperationId=808906be-2f0b-4fdd-8c75-643af3a4d96d
+[2025-12-24T20:16:08.363Z] LoggerFilterOptions
+[2025-12-24T20:16:08.363Z] {
+[2025-12-24T20:16:08.363Z]   "MinLevel": "None",
+[2025-12-24T20:16:08.363Z]   "Rules": [
+[2025-12-24T20:16:08.364Z]     {
+[2025-12-24T20:16:08.364Z]       "ProviderName": null,
+[2025-12-24T20:16:08.364Z]       "CategoryName": "Microsoft.Hosting.Lifetime",
+[2025-12-24T20:16:08.364Z]       "LogLevel": "None",
+[2025-12-24T20:16:08.364Z]       "Filter": null
+[2025-12-24T20:16:08.364Z]     },
+[2025-12-24T20:16:08.364Z]     {
+[2025-12-24T20:16:08.364Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:16:08.364Z]       "CategoryName": null,
+[2025-12-24T20:16:08.364Z]       "LogLevel": "None",
+[2025-12-24T20:16:08.364Z]       "Filter": null
+[2025-12-24T20:16:08.364Z]     },
+[2025-12-24T20:16:08.364Z]     {
+[2025-12-24T20:16:08.364Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:16:08.370Z]       "CategoryName": null,
+[2025-12-24T20:16:08.370Z]       "LogLevel": null,
+[2025-12-24T20:16:08.370Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:16:08.370Z]     },
+[2025-12-24T20:16:08.370Z]     {
+[2025-12-24T20:16:08.370Z]       "ProviderName": null,
+[2025-12-24T20:16:08.370Z]       "CategoryName": null,
+[2025-12-24T20:16:08.371Z]       "LogLevel": null,
+[2025-12-24T20:16:08.371Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:16:08.371Z]     },
+[2025-12-24T20:16:08.371Z]     {
+[2025-12-24T20:16:08.371Z]       "ProviderName": null,
+[2025-12-24T20:16:08.371Z]       "CategoryName": null,
+[2025-12-24T20:16:08.371Z]       "LogLevel": null,
+[2025-12-24T20:16:08.371Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:16:08.371Z]     },
+[2025-12-24T20:16:08.371Z]     {
+[2025-12-24T20:16:08.371Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:16:08.371Z]       "CategoryName": null,
+[2025-12-24T20:16:08.371Z]       "LogLevel": "None",
+[2025-12-24T20:16:08.371Z]       "Filter": null
+[2025-12-24T20:16:08.371Z]     },
+[2025-12-24T20:16:08.371Z]     {
+[2025-12-24T20:16:08.371Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:16:08.371Z]       "CategoryName": null,
+[2025-12-24T20:16:08.372Z]       "LogLevel": null,
+[2025-12-24T20:16:08.372Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:16:08.372Z]     },
+[2025-12-24T20:16:08.372Z]     {
+[2025-12-24T20:16:08.372Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:16:08.372Z]       "CategoryName": null,
+[2025-12-24T20:16:08.372Z]       "LogLevel": null,
+[2025-12-24T20:16:08.372Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:16:08.372Z]     }
+[2025-12-24T20:16:08.372Z]   ]
+[2025-12-24T20:16:08.372Z] }
+[2025-12-24T20:16:08.373Z] LoggerFilterOptions
+[2025-12-24T20:16:08.373Z] {
+[2025-12-24T20:16:08.373Z]   "MinLevel": "None",
+[2025-12-24T20:16:08.373Z]   "Rules": [
+[2025-12-24T20:16:08.373Z]     {
+[2025-12-24T20:16:08.373Z]       "ProviderName": null,
+[2025-12-24T20:16:08.373Z]       "CategoryName": "Microsoft.Hosting.Lifetime",
+[2025-12-24T20:16:08.373Z]       "LogLevel": "None",
+[2025-12-24T20:16:08.373Z]       "Filter": null
+[2025-12-24T20:16:08.373Z]     },
+[2025-12-24T20:16:08.373Z]     {
+[2025-12-24T20:16:08.373Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:16:08.373Z]       "CategoryName": null,
+[2025-12-24T20:16:08.373Z]       "LogLevel": "None",
+[2025-12-24T20:16:08.374Z]       "Filter": null
+[2025-12-24T20:16:08.374Z]     },
+[2025-12-24T20:16:08.374Z]     {
+[2025-12-24T20:16:08.374Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:16:08.374Z]       "CategoryName": null,
+[2025-12-24T20:16:08.374Z]       "LogLevel": null,
+[2025-12-24T20:16:08.374Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:16:08.374Z]     },
+[2025-12-24T20:16:08.374Z]     {
+[2025-12-24T20:16:08.374Z]       "ProviderName": null,
+[2025-12-24T20:16:08.374Z]       "CategoryName": null,
+[2025-12-24T20:16:08.374Z]       "LogLevel": null,
+[2025-12-24T20:16:08.374Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:16:08.374Z]     },
+[2025-12-24T20:16:08.374Z]     {
+[2025-12-24T20:16:08.374Z]       "ProviderName": null,
+[2025-12-24T20:16:08.375Z]       "CategoryName": null,
+[2025-12-24T20:16:08.375Z]       "LogLevel": null,
+[2025-12-24T20:16:08.375Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:16:08.375Z]     },
+[2025-12-24T20:16:08.375Z]     {
+[2025-12-24T20:16:08.375Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:16:08.375Z]       "CategoryName": null,
+[2025-12-24T20:16:08.375Z]       "LogLevel": "None",
+[2025-12-24T20:16:08.375Z]       "Filter": null
+[2025-12-24T20:16:08.375Z]     },
+[2025-12-24T20:16:08.375Z]     {
+[2025-12-24T20:16:08.375Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:16:08.375Z]       "CategoryName": null,
+[2025-12-24T20:16:08.375Z]       "LogLevel": null,
+[2025-12-24T20:16:08.375Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:16:08.376Z]     },
+[2025-12-24T20:16:08.376Z]     {
+[2025-12-24T20:16:08.376Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:16:08.376Z]       "CategoryName": null,
+[2025-12-24T20:16:08.376Z]       "LogLevel": null,
+[2025-12-24T20:16:08.376Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:16:08.376Z]     }
+[2025-12-24T20:16:08.376Z]   ]
+[2025-12-24T20:16:08.376Z] }
+[2025-12-24T20:16:08.376Z] HttpWorkerOptions
+[2025-12-24T20:16:08.376Z] {
+[2025-12-24T20:16:08.376Z]   "Type": 0,
+[2025-12-24T20:16:08.376Z]   "Description": null,
+[2025-12-24T20:16:08.376Z]   "Arguments": null,
+[2025-12-24T20:16:08.376Z]   "Port": 41867,
+[2025-12-24T20:16:08.377Z]   "IsPortManuallySet": false,
+[2025-12-24T20:16:08.377Z]   "EnableForwardingHttpRequest": false,
+[2025-12-24T20:16:08.377Z]   "EnableProxyingHttpRequest": false,
+[2025-12-24T20:16:08.377Z]   "InitializationTimeout": "00:00:30",
+[2025-12-24T20:16:08.377Z]   "CustomRoutesEnabled": false,
+[2025-12-24T20:16:08.377Z]   "Http": null
+[2025-12-24T20:16:08.377Z] }
+[2025-12-24T20:16:08.377Z] FunctionResultAggregatorOptions
+[2025-12-24T20:16:08.377Z] {
+[2025-12-24T20:16:08.377Z]   "BatchSize": 1000,
+[2025-12-24T20:16:08.377Z]   "FlushTimeout": "00:00:30",
+[2025-12-24T20:16:08.377Z]   "IsEnabled": true
+[2025-12-24T20:16:08.377Z] }
+[2025-12-24T20:16:08.377Z] ConcurrencyOptions
+[2025-12-24T20:16:08.378Z] {
+[2025-12-24T20:16:08.378Z]   "DynamicConcurrencyEnabled": false,
+[2025-12-24T20:16:08.378Z]   "MaximumFunctionConcurrency": 500,
+[2025-12-24T20:16:08.378Z]   "CPUThreshold": 0.8,
+[2025-12-24T20:16:08.378Z]   "SnapshotPersistenceEnabled": true
+[2025-12-24T20:16:08.378Z] }
+[2025-12-24T20:16:08.378Z] SingletonOptions
+[2025-12-24T20:16:08.378Z] {
+[2025-12-24T20:16:08.378Z]   "LockPeriod": "00:00:15",
+[2025-12-24T20:16:08.378Z]   "ListenerLockPeriod": "00:00:15",
+[2025-12-24T20:16:08.378Z]   "LockAcquisitionTimeout": "10675199.02:48:05.4775807",
+[2025-12-24T20:16:08.378Z]   "LockAcquisitionPollingInterval": "00:00:05",
+[2025-12-24T20:16:08.378Z]   "ListenerLockRecoveryPollingInterval": "00:01:00"
+[2025-12-24T20:16:08.378Z] }
+[2025-12-24T20:16:08.379Z] ScaleOptions
+[2025-12-24T20:16:08.379Z] {
+[2025-12-24T20:16:08.379Z]   "ScaleMetricsMaxAge": "00:02:00",
+[2025-12-24T20:16:08.379Z]   "ScaleMetricsSampleInterval": "00:00:10",
+[2025-12-24T20:16:08.379Z]   "MetricsPurgeEnabled": true,
+[2025-12-24T20:16:08.379Z]   "IsTargetScalingEnabled": true,
+[2025-12-24T20:16:08.379Z]   "IsRuntimeScalingEnabled": false
+[2025-12-24T20:16:08.379Z] }
+[2025-12-24T20:16:08.381Z] Starting JobHost
+[2025-12-24T20:16:08.385Z] Starting Host (HostId=1rv24mc072pavank-1144435140, InstanceId=38631fb2-53fa-454d-b747-c38faf3284f0, Version=4.1044.400.25520, ProcessId=71617, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=(null))
+[2025-12-24T20:16:08.392Z] Loading functions metadata
+[2025-12-24T20:16:08.392Z] Worker indexing is enabled
+[2025-12-24T20:16:08.392Z] Fetching metadata for workerRuntime: node
+[2025-12-24T20:16:08.392Z] Reading functions metadata (Worker)
+[2025-12-24T20:16:08.393Z] Reading functions metadata (Host)
+[2025-12-24T20:16:08.395Z] 10 functions found (Host)
+[2025-12-24T20:16:08.401Z] Reading functions metadata (Custom)
+[2025-12-24T20:16:08.412Z] 0 functions found (Custom)
+[2025-12-24T20:16:08.420Z] 10 functions loaded
+[2025-12-24T20:16:08.507Z] Generating 10 job function(s)
+[2025-12-24T20:16:08.508Z] Worker process started and initialized.
+[2025-12-24T20:16:08.592Z] Found the following functions:
+[2025-12-24T20:16:08.592Z] Host.Functions.ConfirmExpiry
+[2025-12-24T20:16:08.592Z] Host.Functions.CreateSAS
+[2025-12-24T20:16:08.592Z] Host.Functions.DailyReminder
+[2025-12-24T20:16:08.593Z] Host.Functions.DeleteExpiry
+[2025-12-24T20:16:08.593Z] Host.Functions.GetExpiries
+[2025-12-24T20:16:08.593Z] Host.Functions.MarkRenewed
+[2025-12-24T20:16:08.593Z] Host.Functions.ProcessUpload
+[2025-12-24T20:16:08.593Z] Host.Functions.RenewExpiry
+[2025-12-24T20:16:08.593Z] Host.Functions.UpdateExpiry
+[2025-12-24T20:16:08.593Z] Host.Functions.UploadDocument
+[2025-12-24T20:16:08.593Z] 
+[2025-12-24T20:16:08.618Z] HttpOptions
+[2025-12-24T20:16:08.618Z] {
+[2025-12-24T20:16:08.618Z]   "DynamicThrottlesEnabled": false,
+[2025-12-24T20:16:08.618Z]   "EnableChunkedRequestBinding": false,
+[2025-12-24T20:16:08.619Z]   "MaxConcurrentRequests": -1,
+[2025-12-24T20:16:08.619Z]   "MaxOutstandingRequests": -1,
+[2025-12-24T20:16:08.619Z]   "RoutePrefix": "api"
+[2025-12-24T20:16:08.619Z] }
+[2025-12-24T20:16:08.621Z] Initializing function HTTP routes
+[2025-12-24T20:16:08.621Z] Mapped function route 'api/ConfirmExpiry' [post] to 'ConfirmExpiry'
+[2025-12-24T20:16:08.621Z] Mapped function route 'api/CreateSAS' [get,post] to 'CreateSAS'
+[2025-12-24T20:16:08.621Z] Mapped function route 'api/DeleteExpiry' [post] to 'DeleteExpiry'
+[2025-12-24T20:16:08.621Z] Mapped function route 'api/GetExpiries' [get] to 'GetExpiries'
+[2025-12-24T20:16:08.621Z] Mapped function route 'api/MarkRenewed' [post] to 'MarkRenewed'
+[2025-12-24T20:16:08.621Z] Mapped function route 'api/RenewExpiry' [post] to 'RenewExpiry'
+[2025-12-24T20:16:08.621Z] Mapped function route 'api/UpdateExpiry' [post] to 'UpdateExpiry'
+[2025-12-24T20:16:08.621Z] Mapped function route 'api/UploadDocument' [post] to 'UploadDocument'
+[2025-12-24T20:16:08.621Z] 
+[2025-12-24T20:16:08.630Z] Host initialized (235ms)
+
+Functions:
+
+	ConfirmExpiry: [POST] http://localhost:7072/api/ConfirmExpiry
+
+	CreateSAS: [GET,POST] http://localhost:7072/api/CreateSAS
+
+	DeleteExpiry: [POST] http://localhost:7072/api/DeleteExpiry
+
+	GetExpiries: [GET] http://localhost:7072/api/GetExpiries
+
+	MarkRenewed: [POST] http://localhost:7072/api/MarkRenewed
+
+	RenewExpiry: [POST] http://localhost:7072/api/RenewExpiry
+
+	UpdateExpiry: [POST] http://localhost:7072/api/UpdateExpiry
+
+	UploadDocument: [POST] http://localhost:7072/api/UploadDocument
+
+	DailyReminder: timerTrigger
+
+	ProcessUpload: eventGridTrigger
+
+[2025-12-24T20:16:08.756Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionLoadRequest
+[2025-12-24T20:16:08.757Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionLoadRequest
+[2025-12-24T20:16:08.760Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionLoadRequest
+[2025-12-24T20:16:08.761Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionLoadRequest
+[2025-12-24T20:16:08.761Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionLoadRequest
+[2025-12-24T20:16:08.762Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionLoadRequest
+[2025-12-24T20:16:08.762Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionLoadRequest
+[2025-12-24T20:16:08.763Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionLoadRequest
+[2025-12-24T20:16:08.763Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionLoadRequest
+[2025-12-24T20:16:08.764Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionLoadRequest
+[2025-12-24T20:16:08.948Z] The next 5 occurrences of the 'DailyReminder' schedule (Cron: '0 0 9 * * *') will be:
+[2025-12-24T20:16:08.948Z] 12/25/2025 09:00:00+04:00 (12/25/2025 05:00:00Z)
+[2025-12-24T20:16:08.948Z] 12/26/2025 09:00:00+04:00 (12/26/2025 05:00:00Z)
+[2025-12-24T20:16:08.948Z] 12/27/2025 09:00:00+04:00 (12/27/2025 05:00:00Z)
+[2025-12-24T20:16:08.948Z] 12/28/2025 09:00:00+04:00 (12/28/2025 05:00:00Z)
+[2025-12-24T20:16:08.948Z] 12/29/2025 09:00:00+04:00 (12/29/2025 05:00:00Z)
+[2025-12-24T20:16:08.948Z] 
+[2025-12-24T20:16:08.967Z] Host started (580ms)
+[2025-12-24T20:16:08.968Z] Job host started
+[2025-12-24T20:16:13.579Z] Host lock lease acquired by instance ID '000000000000000000000000C76C336E'.
+[2025-12-24T20:16:17.383Z] Executing HTTP request: {
+[2025-12-24T20:16:17.384Z]   "requestId": "c91f3210-1fd8-4a87-a0ee-7f25db5e9210",
+[2025-12-24T20:16:17.384Z]   "method": "POST",
+[2025-12-24T20:16:17.384Z]   "userAgent": "curl/8.5.0",
+[2025-12-24T20:16:17.384Z]   "uri": "/api/uploaddocument"
+[2025-12-24T20:16:17.384Z] }
+[2025-12-24T20:16:17.775Z] Executing 'Functions.UploadDocument' (Reason='This function was programmatically called via the host APIs.', Id=65ed899e-6c6c-43b6-9420-ecb7dcf128c8)
+[2025-12-24T20:16:18.023Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionInvocationRequest with invocationId 65ed899e-6c6c-43b6-9420-ecb7dcf128c8
+[2025-12-24T20:16:19.479Z] Executed 'Functions.UploadDocument' (Succeeded, Id=65ed899e-6c6c-43b6-9420-ecb7dcf128c8, Duration=1760ms)
+[2025-12-24T20:16:19.513Z] Executed HTTP request: {
+[2025-12-24T20:16:19.514Z]   "requestId": "c91f3210-1fd8-4a87-a0ee-7f25db5e9210",
+[2025-12-24T20:16:19.514Z]   "identities": "(WebJobsAuthLevel:Admin)",
+[2025-12-24T20:16:19.514Z]   "status": "200",
+[2025-12-24T20:16:19.514Z]   "duration": "2128"
+[2025-12-24T20:16:19.514Z] }
+[2025-12-24T20:17:15.553Z] Executing HTTP request: {
+[2025-12-24T20:17:15.553Z]   "requestId": "ce8ead1e-1a9d-4ad4-a283-9b976a66fedd",
+[2025-12-24T20:17:15.553Z]   "method": "GET",
+[2025-12-24T20:17:15.553Z]   "userAgent": "curl/8.5.0",
+[2025-12-24T20:17:15.553Z]   "uri": "/api/getexpiries"
+[2025-12-24T20:17:15.553Z] }
+[2025-12-24T20:17:15.572Z] Executing 'Functions.GetExpiries' (Reason='This function was programmatically called via the host APIs.', Id=d8ccb0d0-f02a-4fcb-b55b-28d58c7e3799)
+[2025-12-24T20:17:15.589Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b received FunctionInvocationRequest with invocationId d8ccb0d0-f02a-4fcb-b55b-28d58c7e3799
+[2025-12-24T20:17:15.605Z] GetExpiries error TypeError: service.getTableClient is not a function
+[2025-12-24T20:17:15.605Z]     at module.exports (/home/tempadmin/Music/Expiry-Minder-Full/api/GetExpiries/index.js:16:33)
+[2025-12-24T20:17:15.605Z]     at t.InvocationModel.<anonymous> (/usr/local/lib/node_modules/azure-functions-core-tools/bin/workers/node/dist/src/worker-bundle.js:2:66750)
+[2025-12-24T20:17:15.605Z]     at Generator.next (<anonymous>)
+[2025-12-24T20:17:15.605Z]     at /usr/local/lib/node_modules/azure-functions-core-tools/bin/workers/node/dist/src/worker-bundle.js:2:65075
+[2025-12-24T20:17:15.606Z]     at new Promise (<anonymous>)
+[2025-12-24T20:17:15.606Z]     at p (/usr/local/lib/node_modules/azure-functions-core-tools/bin/workers/node/dist/src/worker-bundle.js:2:64820)
+[2025-12-24T20:17:15.606Z]     at t.InvocationModel.invokeFunction (/usr/local/lib/node_modules/azure-functions-core-tools/bin/workers/node/dist/src/worker-bundle.js:2:66557)
+[2025-12-24T20:17:15.606Z]     at y.<anonymous> (/usr/local/lib/node_modules/azure-functions-core-tools/bin/workers/node/dist/src/worker-bundle.js:2:40057)
+[2025-12-24T20:17:15.606Z]     at Generator.next (<anonymous>)
+[2025-12-24T20:17:15.606Z]     at o (/usr/local/lib/node_modules/azure-functions-core-tools/bin/workers/node/dist/src/worker-bundle.js:2:37145)
+[2025-12-24T20:17:15.610Z] Executed 'Functions.GetExpiries' (Succeeded, Id=d8ccb0d0-f02a-4fcb-b55b-28d58c7e3799, Duration=50ms)
+[2025-12-24T20:17:15.613Z] Executed HTTP request: {
+[2025-12-24T20:17:15.613Z]   "requestId": "ce8ead1e-1a9d-4ad4-a283-9b976a66fedd",
+[2025-12-24T20:17:15.613Z]   "identities": "(WebJobsAuthLevel:Admin)",
+[2025-12-24T20:17:15.613Z]   "status": "500",
+[2025-12-24T20:17:15.613Z]   "duration": "59"
+[2025-12-24T20:17:15.613Z] }
+[2025-12-24T20:17:32.122Z] Restarting host.
+[2025-12-24T20:17:32.126Z] ScriptHostRecycleOptions
+[2025-12-24T20:17:32.126Z] {
+[2025-12-24T20:17:32.126Z]   "SequentialHostRestartRequired": true
+[2025-12-24T20:17:32.126Z] }
+[2025-12-24T20:17:32.136Z] Stopping JobHost
+[2025-12-24T20:17:32.141Z] Stopping the listener 'Microsoft.Azure.WebJobs.Host.Listeners.SingletonListener' for function 'DailyReminder'
+[2025-12-24T20:17:32.156Z] Stopping the listener 'Microsoft.Azure.WebJobs.Extensions.EventGrid.EventGridListener' for function 'ProcessUpload'
+[2025-12-24T20:17:32.157Z] Stopped the listener 'Microsoft.Azure.WebJobs.Extensions.EventGrid.EventGridListener' for function 'ProcessUpload'
+[2025-12-24T20:17:32.223Z] Stopped the listener 'Microsoft.Azure.WebJobs.Host.Listeners.SingletonListener' for function 'DailyReminder'
+[2025-12-24T20:17:32.226Z] Job host stopped
+[2025-12-24T20:17:32.301Z] Building host: version spec: , startup suppressed: 'False', configuration suppressed: 'False', startup operation id: '4c2fbdba-f40f-41d5-9c2a-467e80c17eb0'
+[2025-12-24T20:17:32.363Z] Reading host configuration file '/home/tempadmin/Music/Expiry-Minder-Full/api/host.json'
+[2025-12-24T20:17:32.363Z] Host configuration file read:
+[2025-12-24T20:17:32.363Z] {
+[2025-12-24T20:17:32.363Z]   "version": "2.0",
+[2025-12-24T20:17:32.363Z]   "isDefaultHostConfig": true,
+[2025-12-24T20:17:32.363Z]   "extensionBundle": {
+[2025-12-24T20:17:32.363Z]     "id": "Microsoft.Azure.Functions.ExtensionBundle",
+[2025-12-24T20:17:32.363Z]     "version": "[4.*, 5.0.0)"
+[2025-12-24T20:17:32.363Z]   }
+[2025-12-24T20:17:32.364Z] }
+[2025-12-24T20:17:32.365Z] Looking for extension bundle Microsoft.Azure.Functions.ExtensionBundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle
+[2025-12-24T20:17:32.366Z] Applying platform release channel configuration LATEST. Bundle version 4.30.0 will be used
+[2025-12-24T20:17:32.366Z] Found a matching extension bundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0
+[2025-12-24T20:17:32.366Z] Loading functions metadata
+[2025-12-24T20:17:32.366Z] Worker indexing is enabled
+[2025-12-24T20:17:32.366Z] Fetching metadata for workerRuntime: node
+[2025-12-24T20:17:32.367Z] Reading functions metadata (Worker)
+[2025-12-24T20:17:32.367Z] Shutting down language worker channels for runtime:node
+[2025-12-24T20:17:32.373Z] Worker f926edd2-42a1-429a-804c-8160fd5b329b exited with code 0
+[2025-12-24T20:17:32.588Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a connecting on 127.0.0.1:45471
+[2025-12-24T20:17:32.727Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received WorkerInitRequest
+[2025-12-24T20:17:32.738Z] Node.js v18 reached EOL on 2025-04. Please upgrade to a supported version: https://aka.ms/functions-nodejs-supported-versions
+[2025-12-24T20:17:32.744Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionsMetadataRequest
+[2025-12-24T20:17:32.744Z] Reading functions metadata (Host)
+[2025-12-24T20:17:32.747Z] 10 functions found (Host)
+[2025-12-24T20:17:32.748Z] 10 functions loaded
+[2025-12-24T20:17:32.748Z] Looking for extension bundle Microsoft.Azure.Functions.ExtensionBundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle
+[2025-12-24T20:17:32.749Z] Applying platform release channel configuration LATEST. Bundle version 4.30.0 will be used
+[2025-12-24T20:17:32.749Z] Found a matching extension bundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0
+[2025-12-24T20:17:32.749Z] Fetching information on versions of extension bundle Microsoft.Azure.Functions.ExtensionBundle available on https://cdn.functions.azure.com/public/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/index.json
+[2025-12-24T20:17:32.908Z] Applying platform release channel configuration LATEST. Bundle version 4.30.0 will be used
+[2025-12-24T20:17:32.908Z] Skipping bundle download since it already exists at path /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0
+[2025-12-24T20:17:32.908Z] Loading extension bundle from /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0/bin
+[2025-12-24T20:17:32.908Z] Script Startup resetting load context with base path: '/home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0/bin'.
+[2025-12-24T20:17:32.912Z] Loading startup extension 'EventGrid'
+[2025-12-24T20:17:32.924Z] Loaded extension 'EventGrid' (3.5.0.0)
+[2025-12-24T20:17:32.927Z] Reading host configuration file '/home/tempadmin/Music/Expiry-Minder-Full/api/host.json'
+[2025-12-24T20:17:32.927Z] Host configuration file read:
+[2025-12-24T20:17:32.927Z] {
+[2025-12-24T20:17:32.927Z]   "version": "2.0",
+[2025-12-24T20:17:32.927Z]   "isDefaultHostConfig": true,
+[2025-12-24T20:17:32.927Z]   "extensionBundle": {
+[2025-12-24T20:17:32.927Z]     "id": "Microsoft.Azure.Functions.ExtensionBundle",
+[2025-12-24T20:17:32.927Z]     "version": "[4.*, 5.0.0)"
+[2025-12-24T20:17:32.928Z]   }
+[2025-12-24T20:17:32.928Z] }
+[2025-12-24T20:17:32.970Z] Initializing Warmup Extension.
+[2025-12-24T20:17:32.974Z] registered EventGrid Endpoint = http://localhost:7072/runtime/webhooks/eventgrid
+[2025-12-24T20:17:32.987Z] Initializing Host. OperationId: '4c2fbdba-f40f-41d5-9c2a-467e80c17eb0'.
+[2025-12-24T20:17:32.987Z] Host initialization: ConsecutiveErrors=0, StartupCount=2, OperationId=4c2fbdba-f40f-41d5-9c2a-467e80c17eb0
+[2025-12-24T20:17:32.999Z] LoggerFilterOptions
+[2025-12-24T20:17:32.999Z] {
+[2025-12-24T20:17:32.999Z]   "MinLevel": "None",
+[2025-12-24T20:17:33.000Z]   "Rules": [
+[2025-12-24T20:17:33.000Z]     {
+[2025-12-24T20:17:33.000Z]       "ProviderName": null,
+[2025-12-24T20:17:33.000Z]       "CategoryName": "Microsoft.Hosting.Lifetime",
+[2025-12-24T20:17:33.000Z]       "LogLevel": "None",
+[2025-12-24T20:17:33.000Z]       "Filter": null
+[2025-12-24T20:17:33.000Z]     },
+[2025-12-24T20:17:33.000Z]     {
+[2025-12-24T20:17:33.000Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:17:33.000Z]       "CategoryName": null,
+[2025-12-24T20:17:33.000Z]       "LogLevel": "None",
+[2025-12-24T20:17:33.000Z]       "Filter": null
+[2025-12-24T20:17:33.000Z]     },
+[2025-12-24T20:17:33.000Z]     {
+[2025-12-24T20:17:33.000Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:17:33.000Z]       "CategoryName": null,
+[2025-12-24T20:17:33.000Z]       "LogLevel": null,
+[2025-12-24T20:17:33.000Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:17:33.000Z]     },
+[2025-12-24T20:17:33.000Z]     {
+[2025-12-24T20:17:33.000Z]       "ProviderName": null,
+[2025-12-24T20:17:33.000Z]       "CategoryName": null,
+[2025-12-24T20:17:33.001Z]       "LogLevel": null,
+[2025-12-24T20:17:33.001Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:17:33.001Z]     },
+[2025-12-24T20:17:33.001Z]     {
+[2025-12-24T20:17:33.001Z]       "ProviderName": null,
+[2025-12-24T20:17:33.001Z]       "CategoryName": null,
+[2025-12-24T20:17:33.001Z]       "LogLevel": null,
+[2025-12-24T20:17:33.001Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:17:33.001Z]     },
+[2025-12-24T20:17:33.001Z]     {
+[2025-12-24T20:17:33.001Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:17:33.001Z]       "CategoryName": null,
+[2025-12-24T20:17:33.001Z]       "LogLevel": "None",
+[2025-12-24T20:17:33.001Z]       "Filter": null
+[2025-12-24T20:17:33.001Z]     },
+[2025-12-24T20:17:33.001Z]     {
+[2025-12-24T20:17:33.001Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:17:33.001Z]       "CategoryName": null,
+[2025-12-24T20:17:33.001Z]       "LogLevel": null,
+[2025-12-24T20:17:33.001Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:17:33.001Z]     },
+[2025-12-24T20:17:33.001Z]     {
+[2025-12-24T20:17:33.002Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:17:33.002Z]       "CategoryName": null,
+[2025-12-24T20:17:33.002Z]       "LogLevel": null,
+[2025-12-24T20:17:33.002Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:17:33.002Z]     }
+[2025-12-24T20:17:33.002Z]   ]
+[2025-12-24T20:17:33.002Z] }
+[2025-12-24T20:17:33.002Z] LoggerFilterOptions
+[2025-12-24T20:17:33.002Z] {
+[2025-12-24T20:17:33.002Z]   "MinLevel": "None",
+[2025-12-24T20:17:33.002Z]   "Rules": [
+[2025-12-24T20:17:33.002Z]     {
+[2025-12-24T20:17:33.002Z]       "ProviderName": null,
+[2025-12-24T20:17:33.002Z]       "CategoryName": "Microsoft.Hosting.Lifetime",
+[2025-12-24T20:17:33.002Z]       "LogLevel": "None",
+[2025-12-24T20:17:33.002Z]       "Filter": null
+[2025-12-24T20:17:33.002Z]     },
+[2025-12-24T20:17:33.002Z]     {
+[2025-12-24T20:17:33.002Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:17:33.002Z]       "CategoryName": null,
+[2025-12-24T20:17:33.003Z]       "LogLevel": "None",
+[2025-12-24T20:17:33.003Z]       "Filter": null
+[2025-12-24T20:17:33.003Z]     },
+[2025-12-24T20:17:33.003Z]     {
+[2025-12-24T20:17:33.003Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:17:33.003Z]       "CategoryName": null,
+[2025-12-24T20:17:33.003Z]       "LogLevel": null,
+[2025-12-24T20:17:33.003Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:17:33.003Z]     },
+[2025-12-24T20:17:33.003Z]     {
+[2025-12-24T20:17:33.003Z]       "ProviderName": null,
+[2025-12-24T20:17:33.003Z]       "CategoryName": null,
+[2025-12-24T20:17:33.003Z]       "LogLevel": null,
+[2025-12-24T20:17:33.003Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:17:33.003Z]     },
+[2025-12-24T20:17:33.003Z]     {
+[2025-12-24T20:17:33.003Z]       "ProviderName": null,
+[2025-12-24T20:17:33.003Z]       "CategoryName": null,
+[2025-12-24T20:17:33.003Z]       "LogLevel": null,
+[2025-12-24T20:17:33.003Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:17:33.003Z]     },
+[2025-12-24T20:17:33.003Z]     {
+[2025-12-24T20:17:33.003Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:17:33.004Z]       "CategoryName": null,
+[2025-12-24T20:17:33.004Z]       "LogLevel": "None",
+[2025-12-24T20:17:33.004Z]       "Filter": null
+[2025-12-24T20:17:33.004Z]     },
+[2025-12-24T20:17:33.004Z]     {
+[2025-12-24T20:17:33.004Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:17:33.004Z]       "CategoryName": null,
+[2025-12-24T20:17:33.004Z]       "LogLevel": null,
+[2025-12-24T20:17:33.004Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:17:33.004Z]     },
+[2025-12-24T20:17:33.004Z]     {
+[2025-12-24T20:17:33.004Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:17:33.004Z]       "CategoryName": null,
+[2025-12-24T20:17:33.004Z]       "LogLevel": null,
+[2025-12-24T20:17:33.004Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:17:33.004Z]     }
+[2025-12-24T20:17:33.004Z]   ]
+[2025-12-24T20:17:33.004Z] }
+[2025-12-24T20:17:33.004Z] HttpWorkerOptions
+[2025-12-24T20:17:33.004Z] {
+[2025-12-24T20:17:33.004Z]   "Type": 0,
+[2025-12-24T20:17:33.004Z]   "Description": null,
+[2025-12-24T20:17:33.005Z]   "Arguments": null,
+[2025-12-24T20:17:33.005Z]   "Port": 40423,
+[2025-12-24T20:17:33.005Z]   "IsPortManuallySet": false,
+[2025-12-24T20:17:33.005Z]   "EnableForwardingHttpRequest": false,
+[2025-12-24T20:17:33.005Z]   "EnableProxyingHttpRequest": false,
+[2025-12-24T20:17:33.005Z]   "InitializationTimeout": "00:00:30",
+[2025-12-24T20:17:33.005Z]   "CustomRoutesEnabled": false,
+[2025-12-24T20:17:33.005Z]   "Http": null
+[2025-12-24T20:17:33.005Z] }
+[2025-12-24T20:17:33.005Z] FunctionResultAggregatorOptions
+[2025-12-24T20:17:33.005Z] {
+[2025-12-24T20:17:33.005Z]   "BatchSize": 1000,
+[2025-12-24T20:17:33.005Z]   "FlushTimeout": "00:00:30",
+[2025-12-24T20:17:33.005Z]   "IsEnabled": true
+[2025-12-24T20:17:33.005Z] }
+[2025-12-24T20:17:33.006Z] ConcurrencyOptions
+[2025-12-24T20:17:33.006Z] {
+[2025-12-24T20:17:33.006Z]   "DynamicConcurrencyEnabled": false,
+[2025-12-24T20:17:33.006Z]   "MaximumFunctionConcurrency": 500,
+[2025-12-24T20:17:33.006Z]   "CPUThreshold": 0.8,
+[2025-12-24T20:17:33.006Z]   "SnapshotPersistenceEnabled": true
+[2025-12-24T20:17:33.006Z] }
+[2025-12-24T20:17:33.006Z] SingletonOptions
+[2025-12-24T20:17:33.006Z] {
+[2025-12-24T20:17:33.006Z]   "LockPeriod": "00:00:15",
+[2025-12-24T20:17:33.006Z]   "ListenerLockPeriod": "00:00:15",
+[2025-12-24T20:17:33.006Z]   "LockAcquisitionTimeout": "10675199.02:48:05.4775807",
+[2025-12-24T20:17:33.006Z]   "LockAcquisitionPollingInterval": "00:00:05",
+[2025-12-24T20:17:33.006Z]   "ListenerLockRecoveryPollingInterval": "00:01:00"
+[2025-12-24T20:17:33.006Z] }
+[2025-12-24T20:17:33.006Z] ScaleOptions
+[2025-12-24T20:17:33.007Z] {
+[2025-12-24T20:17:33.007Z]   "ScaleMetricsMaxAge": "00:02:00",
+[2025-12-24T20:17:33.007Z]   "ScaleMetricsSampleInterval": "00:00:10",
+[2025-12-24T20:17:33.016Z]   "MetricsPurgeEnabled": true,
+[2025-12-24T20:17:33.016Z]   "IsTargetScalingEnabled": true,
+[2025-12-24T20:17:33.016Z]   "IsRuntimeScalingEnabled": false
+[2025-12-24T20:17:33.016Z] }
+[2025-12-24T20:17:33.016Z] Starting JobHost
+[2025-12-24T20:17:33.017Z] Starting Host (HostId=1rv24mc072pavank-1144435140, InstanceId=29503971-e088-4494-b633-0211ff620637, Version=4.1044.400.25520, ProcessId=71617, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=(null))
+[2025-12-24T20:17:33.017Z] Loading functions metadata
+[2025-12-24T20:17:33.017Z] Worker indexing is enabled
+[2025-12-24T20:17:33.017Z] Fetching metadata for workerRuntime: node
+[2025-12-24T20:17:33.017Z] Reading functions metadata (Worker)
+[2025-12-24T20:17:33.017Z] Reading functions metadata (Host)
+[2025-12-24T20:17:33.020Z] 10 functions found (Host)
+[2025-12-24T20:17:33.021Z] Reading functions metadata (Custom)
+[2025-12-24T20:17:33.022Z] 0 functions found (Custom)
+[2025-12-24T20:17:33.022Z] 10 functions loaded
+[2025-12-24T20:17:33.029Z] Worker process started and initialized.
+[2025-12-24T20:17:33.029Z] Generating 10 job function(s)
+[2025-12-24T20:17:33.050Z] Found the following functions:
+[2025-12-24T20:17:33.050Z] Host.Functions.ConfirmExpiry
+[2025-12-24T20:17:33.050Z] Host.Functions.CreateSAS
+[2025-12-24T20:17:33.050Z] Host.Functions.DailyReminder
+[2025-12-24T20:17:33.050Z] Host.Functions.DeleteExpiry
+[2025-12-24T20:17:33.050Z] Host.Functions.GetExpiries
+[2025-12-24T20:17:33.050Z] Host.Functions.MarkRenewed
+[2025-12-24T20:17:33.050Z] Host.Functions.ProcessUpload
+[2025-12-24T20:17:33.050Z] Host.Functions.RenewExpiry
+[2025-12-24T20:17:33.050Z] Host.Functions.UpdateExpiry
+[2025-12-24T20:17:33.051Z] Host.Functions.UploadDocument
+[2025-12-24T20:17:33.051Z] 
+[2025-12-24T20:17:33.052Z] HttpOptions
+[2025-12-24T20:17:33.052Z] {
+[2025-12-24T20:17:33.052Z]   "DynamicThrottlesEnabled": false,
+[2025-12-24T20:17:33.052Z]   "EnableChunkedRequestBinding": false,
+[2025-12-24T20:17:33.052Z] Initializing function HTTP routes
+[2025-12-24T20:17:33.052Z]   "MaxConcurrentRequests": -1,
+[2025-12-24T20:17:33.053Z] Mapped function route 'api/ConfirmExpiry' [post] to 'ConfirmExpiry'
+[2025-12-24T20:17:33.053Z]   "MaxOutstandingRequests": -1,
+[2025-12-24T20:17:33.053Z]   "RoutePrefix": "api"
+[2025-12-24T20:17:33.053Z] }
+[2025-12-24T20:17:33.053Z] Mapped function route 'api/CreateSAS' [get,post] to 'CreateSAS'
+[2025-12-24T20:17:33.053Z] Mapped function route 'api/DeleteExpiry' [post] to 'DeleteExpiry'
+[2025-12-24T20:17:33.053Z] Mapped function route 'api/GetExpiries' [get] to 'GetExpiries'
+[2025-12-24T20:17:33.053Z] Mapped function route 'api/MarkRenewed' [post] to 'MarkRenewed'
+[2025-12-24T20:17:33.053Z] Mapped function route 'api/RenewExpiry' [post] to 'RenewExpiry'
+[2025-12-24T20:17:33.053Z] Mapped function route 'api/UpdateExpiry' [post] to 'UpdateExpiry'
+[2025-12-24T20:17:33.053Z] Mapped function route 'api/UploadDocument' [post] to 'UploadDocument'
+[2025-12-24T20:17:33.053Z] 
+[2025-12-24T20:17:33.053Z] Host initialized (36ms)
+[2025-12-24T20:17:33.202Z] The next 5 occurrences of the 'DailyReminder' schedule (Cron: '0 0 9 * * *') will be:
+[2025-12-24T20:17:33.202Z] 12/25/2025 09:00:00+04:00 (12/25/2025 05:00:00Z)
+[2025-12-24T20:17:33.202Z] 12/26/2025 09:00:00+04:00 (12/26/2025 05:00:00Z)
+[2025-12-24T20:17:33.202Z] 12/27/2025 09:00:00+04:00 (12/27/2025 05:00:00Z)
+[2025-12-24T20:17:33.202Z] 12/28/2025 09:00:00+04:00 (12/28/2025 05:00:00Z)
+[2025-12-24T20:17:33.202Z] 12/29/2025 09:00:00+04:00 (12/29/2025 05:00:00Z)
+[2025-12-24T20:17:33.202Z] 
+[2025-12-24T20:17:33.203Z] Host started (185ms)
+[2025-12-24T20:17:33.203Z] Job host started
+[2025-12-24T20:17:33.219Z] Host restarted.
+[2025-12-24T20:17:33.255Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionLoadRequest
+[2025-12-24T20:17:33.255Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionLoadRequest
+[2025-12-24T20:17:33.327Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionLoadRequest
+[2025-12-24T20:17:33.329Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionLoadRequest
+[2025-12-24T20:17:33.329Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionLoadRequest
+[2025-12-24T20:17:33.330Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionLoadRequest
+[2025-12-24T20:17:33.330Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionLoadRequest
+[2025-12-24T20:17:33.331Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionLoadRequest
+[2025-12-24T20:17:33.331Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionLoadRequest
+[2025-12-24T20:17:33.332Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionLoadRequest
+[2025-12-24T20:17:38.175Z] Host lock lease acquired by instance ID '000000000000000000000000C76C336E'.
+[2025-12-24T20:17:46.225Z] Executing HTTP request: {
+[2025-12-24T20:17:46.225Z]   "requestId": "fbe3b386-dc72-44a0-8fdc-d2d0b66283e5",
+[2025-12-24T20:17:46.225Z]   "method": "GET",
+[2025-12-24T20:17:46.226Z]   "userAgent": "curl/8.5.0",
+[2025-12-24T20:17:46.226Z]   "uri": "/api/getexpiries"
+[2025-12-24T20:17:46.226Z] }
+[2025-12-24T20:17:46.234Z] Executing 'Functions.GetExpiries' (Reason='This function was programmatically called via the host APIs.', Id=7c0cc288-16f5-4ab4-90a1-302c4db2cc00)
+[2025-12-24T20:17:46.402Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a received FunctionInvocationRequest with invocationId 7c0cc288-16f5-4ab4-90a1-302c4db2cc00
+[2025-12-24T20:17:46.692Z] Executed 'Functions.GetExpiries' (Succeeded, Id=7c0cc288-16f5-4ab4-90a1-302c4db2cc00, Duration=458ms)
+[2025-12-24T20:17:46.693Z] Executed HTTP request: {
+[2025-12-24T20:17:46.693Z]   "requestId": "fbe3b386-dc72-44a0-8fdc-d2d0b66283e5",
+[2025-12-24T20:17:46.693Z]   "identities": "(WebJobsAuthLevel:Admin)",
+[2025-12-24T20:17:46.693Z]   "status": "200",
+[2025-12-24T20:17:46.693Z]   "duration": "467"
+[2025-12-24T20:17:46.693Z] }
+[2025-12-24T20:18:59.020Z] Restarting host.
+[2025-12-24T20:18:59.023Z] ScriptHostRecycleOptions
+[2025-12-24T20:18:59.023Z] {
+[2025-12-24T20:18:59.023Z]   "SequentialHostRestartRequired": true
+[2025-12-24T20:18:59.023Z] }
+[2025-12-24T20:18:59.024Z] Stopping JobHost
+[2025-12-24T20:18:59.024Z] Stopping the listener 'Microsoft.Azure.WebJobs.Host.Listeners.SingletonListener' for function 'DailyReminder'
+[2025-12-24T20:18:59.024Z] Stopping the listener 'Microsoft.Azure.WebJobs.Extensions.EventGrid.EventGridListener' for function 'ProcessUpload'
+[2025-12-24T20:18:59.025Z] Stopped the listener 'Microsoft.Azure.WebJobs.Extensions.EventGrid.EventGridListener' for function 'ProcessUpload'
+[2025-12-24T20:18:59.086Z] Stopped the listener 'Microsoft.Azure.WebJobs.Host.Listeners.SingletonListener' for function 'DailyReminder'
+[2025-12-24T20:18:59.086Z] Job host stopped
+[2025-12-24T20:18:59.133Z] Building host: version spec: , startup suppressed: 'False', configuration suppressed: 'False', startup operation id: 'ac3587da-4591-495a-8dc4-f19f7b9eb110'
+[2025-12-24T20:18:59.195Z] Reading host configuration file '/home/tempadmin/Music/Expiry-Minder-Full/api/host.json'
+[2025-12-24T20:18:59.195Z] Host configuration file read:
+[2025-12-24T20:18:59.195Z] {
+[2025-12-24T20:18:59.195Z]   "version": "2.0",
+[2025-12-24T20:18:59.195Z]   "isDefaultHostConfig": true,
+[2025-12-24T20:18:59.195Z]   "extensionBundle": {
+[2025-12-24T20:18:59.195Z]     "id": "Microsoft.Azure.Functions.ExtensionBundle",
+[2025-12-24T20:18:59.196Z]     "version": "[4.*, 5.0.0)"
+[2025-12-24T20:18:59.196Z]   }
+[2025-12-24T20:18:59.196Z] }
+[2025-12-24T20:18:59.197Z] Looking for extension bundle Microsoft.Azure.Functions.ExtensionBundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle
+[2025-12-24T20:18:59.197Z] Applying platform release channel configuration LATEST. Bundle version 4.30.0 will be used
+[2025-12-24T20:18:59.197Z] Found a matching extension bundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0
+[2025-12-24T20:18:59.198Z] Loading functions metadata
+[2025-12-24T20:18:59.198Z] Worker indexing is enabled
+[2025-12-24T20:18:59.198Z] Fetching metadata for workerRuntime: node
+[2025-12-24T20:18:59.198Z] Reading functions metadata (Worker)
+[2025-12-24T20:18:59.198Z] Shutting down language worker channels for runtime:node
+[2025-12-24T20:18:59.203Z] Worker 50475f39-8316-4b0f-8f91-84b43d90d02a exited with code 0
+[2025-12-24T20:18:59.421Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 connecting on 127.0.0.1:45471
+[2025-12-24T20:18:59.542Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received WorkerInitRequest
+[2025-12-24T20:18:59.555Z] Node.js v18 reached EOL on 2025-04. Please upgrade to a supported version: https://aka.ms/functions-nodejs-supported-versions
+[2025-12-24T20:18:59.561Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionsMetadataRequest
+[2025-12-24T20:18:59.561Z] Reading functions metadata (Host)
+[2025-12-24T20:18:59.564Z] 10 functions found (Host)
+[2025-12-24T20:18:59.564Z] 10 functions loaded
+[2025-12-24T20:18:59.565Z] Looking for extension bundle Microsoft.Azure.Functions.ExtensionBundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle
+[2025-12-24T20:18:59.565Z] Applying platform release channel configuration LATEST. Bundle version 4.30.0 will be used
+[2025-12-24T20:18:59.565Z] Found a matching extension bundle at /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0
+[2025-12-24T20:18:59.565Z] Fetching information on versions of extension bundle Microsoft.Azure.Functions.ExtensionBundle available on https://cdn.functions.azure.com/public/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/index.json
+[2025-12-24T20:18:59.811Z] Applying platform release channel configuration LATEST. Bundle version 4.30.0 will be used
+[2025-12-24T20:18:59.811Z] Skipping bundle download since it already exists at path /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0
+[2025-12-24T20:18:59.811Z] Loading extension bundle from /home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0/bin
+[2025-12-24T20:18:59.811Z] Script Startup resetting load context with base path: '/home/tempadmin/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/4.30.0/bin'.
+[2025-12-24T20:18:59.812Z] Loading startup extension 'EventGrid'
+[2025-12-24T20:18:59.820Z] Loaded extension 'EventGrid' (3.5.0.0)
+[2025-12-24T20:18:59.822Z] Reading host configuration file '/home/tempadmin/Music/Expiry-Minder-Full/api/host.json'
+[2025-12-24T20:18:59.822Z] Host configuration file read:
+[2025-12-24T20:18:59.822Z] {
+[2025-12-24T20:18:59.822Z]   "version": "2.0",
+[2025-12-24T20:18:59.822Z]   "isDefaultHostConfig": true,
+[2025-12-24T20:18:59.822Z]   "extensionBundle": {
+[2025-12-24T20:18:59.822Z]     "id": "Microsoft.Azure.Functions.ExtensionBundle",
+[2025-12-24T20:18:59.822Z]     "version": "[4.*, 5.0.0)"
+[2025-12-24T20:18:59.822Z]   }
+[2025-12-24T20:18:59.823Z] }
+[2025-12-24T20:18:59.855Z] Initializing Warmup Extension.
+[2025-12-24T20:18:59.859Z] registered EventGrid Endpoint = http://localhost:7072/runtime/webhooks/eventgrid
+[2025-12-24T20:18:59.863Z] Initializing Host. OperationId: 'ac3587da-4591-495a-8dc4-f19f7b9eb110'.
+[2025-12-24T20:18:59.863Z] Host initialization: ConsecutiveErrors=0, StartupCount=3, OperationId=ac3587da-4591-495a-8dc4-f19f7b9eb110
+[2025-12-24T20:18:59.867Z] LoggerFilterOptions
+[2025-12-24T20:18:59.867Z] {
+[2025-12-24T20:18:59.867Z]   "MinLevel": "None",
+[2025-12-24T20:18:59.867Z]   "Rules": [
+[2025-12-24T20:18:59.867Z]     {
+[2025-12-24T20:18:59.868Z]       "ProviderName": null,
+[2025-12-24T20:18:59.868Z]       "CategoryName": "Microsoft.Hosting.Lifetime",
+[2025-12-24T20:18:59.868Z]       "LogLevel": "None",
+[2025-12-24T20:18:59.868Z]       "Filter": null
+[2025-12-24T20:18:59.868Z]     },
+[2025-12-24T20:18:59.868Z]     {
+[2025-12-24T20:18:59.868Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:18:59.868Z]       "CategoryName": null,
+[2025-12-24T20:18:59.868Z]       "LogLevel": "None",
+[2025-12-24T20:18:59.868Z]       "Filter": null
+[2025-12-24T20:18:59.868Z]     },
+[2025-12-24T20:18:59.868Z]     {
+[2025-12-24T20:18:59.868Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:18:59.868Z]       "CategoryName": null,
+[2025-12-24T20:18:59.868Z]       "LogLevel": null,
+[2025-12-24T20:18:59.868Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:18:59.868Z]     },
+[2025-12-24T20:18:59.868Z]     {
+[2025-12-24T20:18:59.868Z]       "ProviderName": null,
+[2025-12-24T20:18:59.868Z]       "CategoryName": null,
+[2025-12-24T20:18:59.868Z]       "LogLevel": null,
+[2025-12-24T20:18:59.868Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:18:59.868Z]     },
+[2025-12-24T20:18:59.869Z]     {
+[2025-12-24T20:18:59.869Z]       "ProviderName": null,
+[2025-12-24T20:18:59.869Z]       "CategoryName": null,
+[2025-12-24T20:18:59.869Z]       "LogLevel": null,
+[2025-12-24T20:18:59.869Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:18:59.869Z]     },
+[2025-12-24T20:18:59.869Z]     {
+[2025-12-24T20:18:59.869Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:18:59.869Z]       "CategoryName": null,
+[2025-12-24T20:18:59.869Z]       "LogLevel": "None",
+[2025-12-24T20:18:59.869Z]       "Filter": null
+[2025-12-24T20:18:59.869Z]     },
+[2025-12-24T20:18:59.869Z]     {
+[2025-12-24T20:18:59.869Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:18:59.869Z]       "CategoryName": null,
+[2025-12-24T20:18:59.869Z]       "LogLevel": null,
+[2025-12-24T20:18:59.869Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:18:59.869Z]     },
+[2025-12-24T20:18:59.869Z]     {
+[2025-12-24T20:18:59.869Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:18:59.869Z]       "CategoryName": null,
+[2025-12-24T20:18:59.869Z]       "LogLevel": null,
+[2025-12-24T20:18:59.870Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:18:59.870Z]     }
+[2025-12-24T20:18:59.870Z]   ]
+[2025-12-24T20:18:59.870Z] }
+[2025-12-24T20:18:59.870Z] LoggerFilterOptions
+[2025-12-24T20:18:59.870Z] {
+[2025-12-24T20:18:59.870Z]   "MinLevel": "None",
+[2025-12-24T20:18:59.870Z]   "Rules": [
+[2025-12-24T20:18:59.870Z]     {
+[2025-12-24T20:18:59.870Z]       "ProviderName": null,
+[2025-12-24T20:18:59.870Z]       "CategoryName": "Microsoft.Hosting.Lifetime",
+[2025-12-24T20:18:59.870Z]       "LogLevel": "None",
+[2025-12-24T20:18:59.870Z]       "Filter": null
+[2025-12-24T20:18:59.870Z]     },
+[2025-12-24T20:18:59.870Z]     {
+[2025-12-24T20:18:59.870Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:18:59.870Z]       "CategoryName": null,
+[2025-12-24T20:18:59.870Z]       "LogLevel": "None",
+[2025-12-24T20:18:59.870Z]       "Filter": null
+[2025-12-24T20:18:59.870Z]     },
+[2025-12-24T20:18:59.871Z]     {
+[2025-12-24T20:18:59.871Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:18:59.871Z]       "CategoryName": null,
+[2025-12-24T20:18:59.871Z]       "LogLevel": null,
+[2025-12-24T20:18:59.871Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:18:59.871Z]     },
+[2025-12-24T20:18:59.871Z]     {
+[2025-12-24T20:18:59.871Z]       "ProviderName": null,
+[2025-12-24T20:18:59.871Z]       "CategoryName": null,
+[2025-12-24T20:18:59.871Z]       "LogLevel": null,
+[2025-12-24T20:18:59.871Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:18:59.871Z]     },
+[2025-12-24T20:18:59.871Z]     {
+[2025-12-24T20:18:59.871Z]       "ProviderName": null,
+[2025-12-24T20:18:59.871Z]       "CategoryName": null,
+[2025-12-24T20:18:59.871Z]       "LogLevel": null,
+[2025-12-24T20:18:59.871Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:18:59.871Z]     },
+[2025-12-24T20:18:59.871Z]     {
+[2025-12-24T20:18:59.871Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:18:59.871Z]       "CategoryName": null,
+[2025-12-24T20:18:59.871Z]       "LogLevel": "None",
+[2025-12-24T20:18:59.871Z]       "Filter": null
+[2025-12-24T20:18:59.872Z]     },
+[2025-12-24T20:18:59.872Z]     {
+[2025-12-24T20:18:59.872Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-12-24T20:18:59.872Z]       "CategoryName": null,
+[2025-12-24T20:18:59.872Z]       "LogLevel": null,
+[2025-12-24T20:18:59.872Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:18:59.872Z]     },
+[2025-12-24T20:18:59.872Z]     {
+[2025-12-24T20:18:59.872Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-12-24T20:18:59.872Z]       "CategoryName": null,
+[2025-12-24T20:18:59.872Z]       "LogLevel": null,
+[2025-12-24T20:18:59.872Z]       "Filter": "<AddFilter>b__0"
+[2025-12-24T20:18:59.872Z]     }
+[2025-12-24T20:18:59.872Z]   ]
+[2025-12-24T20:18:59.872Z] }
+[2025-12-24T20:18:59.872Z] HttpWorkerOptions
+[2025-12-24T20:18:59.872Z] {
+[2025-12-24T20:18:59.872Z]   "Type": 0,
+[2025-12-24T20:18:59.872Z]   "Description": null,
+[2025-12-24T20:18:59.872Z]   "Arguments": null,
+[2025-12-24T20:18:59.872Z]   "Port": 36939,
+[2025-12-24T20:18:59.872Z]   "IsPortManuallySet": false,
+[2025-12-24T20:18:59.873Z]   "EnableForwardingHttpRequest": false,
+[2025-12-24T20:18:59.873Z]   "EnableProxyingHttpRequest": false,
+[2025-12-24T20:18:59.873Z]   "InitializationTimeout": "00:00:30",
+[2025-12-24T20:18:59.873Z]   "CustomRoutesEnabled": false,
+[2025-12-24T20:18:59.873Z]   "Http": null
+[2025-12-24T20:18:59.873Z] }
+[2025-12-24T20:18:59.873Z] FunctionResultAggregatorOptions
+[2025-12-24T20:18:59.873Z] {
+[2025-12-24T20:18:59.873Z]   "BatchSize": 1000,
+[2025-12-24T20:18:59.873Z]   "FlushTimeout": "00:00:30",
+[2025-12-24T20:18:59.873Z]   "IsEnabled": true
+[2025-12-24T20:18:59.873Z] }
+[2025-12-24T20:18:59.873Z] ConcurrencyOptions
+[2025-12-24T20:18:59.873Z] {
+[2025-12-24T20:18:59.873Z]   "DynamicConcurrencyEnabled": false,
+[2025-12-24T20:18:59.873Z]   "MaximumFunctionConcurrency": 500,
+[2025-12-24T20:18:59.873Z]   "CPUThreshold": 0.8,
+[2025-12-24T20:18:59.873Z]   "SnapshotPersistenceEnabled": true
+[2025-12-24T20:18:59.873Z] }
+[2025-12-24T20:18:59.873Z] SingletonOptions
+[2025-12-24T20:18:59.873Z] {
+[2025-12-24T20:18:59.873Z]   "LockPeriod": "00:00:15",
+[2025-12-24T20:18:59.874Z]   "ListenerLockPeriod": "00:00:15",
+[2025-12-24T20:18:59.874Z]   "LockAcquisitionTimeout": "10675199.02:48:05.4775807",
+[2025-12-24T20:18:59.874Z]   "LockAcquisitionPollingInterval": "00:00:05",
+[2025-12-24T20:18:59.874Z]   "ListenerLockRecoveryPollingInterval": "00:01:00"
+[2025-12-24T20:18:59.874Z] }
+[2025-12-24T20:18:59.874Z] ScaleOptions
+[2025-12-24T20:18:59.874Z] {
+[2025-12-24T20:18:59.874Z]   "ScaleMetricsMaxAge": "00:02:00",
+[2025-12-24T20:18:59.874Z]   "ScaleMetricsSampleInterval": "00:00:10",
+[2025-12-24T20:18:59.874Z]   "MetricsPurgeEnabled": true,
+[2025-12-24T20:18:59.874Z]   "IsTargetScalingEnabled": true,
+[2025-12-24T20:18:59.874Z]   "IsRuntimeScalingEnabled": false
+[2025-12-24T20:18:59.874Z] }
+[2025-12-24T20:18:59.874Z] Starting JobHost
+[2025-12-24T20:18:59.874Z] Starting Host (HostId=1rv24mc072pavank-1144435140, InstanceId=8f5c7b48-03dd-454b-bff5-d4aacca6385f, Version=4.1044.400.25520, ProcessId=71617, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=(null))
+[2025-12-24T20:18:59.874Z] Loading functions metadata
+[2025-12-24T20:18:59.875Z] Worker indexing is enabled
+[2025-12-24T20:18:59.875Z] Fetching metadata for workerRuntime: node
+[2025-12-24T20:18:59.875Z] Reading functions metadata (Worker)
+[2025-12-24T20:18:59.875Z] Reading functions metadata (Host)
+[2025-12-24T20:18:59.877Z] 10 functions found (Host)
+[2025-12-24T20:18:59.877Z] Reading functions metadata (Custom)
+[2025-12-24T20:18:59.877Z] 0 functions found (Custom)
+[2025-12-24T20:18:59.877Z] 10 functions loaded
+[2025-12-24T20:18:59.882Z] Worker process started and initialized.
+[2025-12-24T20:18:59.882Z] Generating 10 job function(s)
+[2025-12-24T20:18:59.908Z] Found the following functions:
+[2025-12-24T20:18:59.908Z] Host.Functions.ConfirmExpiry
+[2025-12-24T20:18:59.908Z] Host.Functions.CreateSAS
+[2025-12-24T20:18:59.908Z] Host.Functions.DailyReminder
+[2025-12-24T20:18:59.908Z] Host.Functions.DeleteExpiry
+[2025-12-24T20:18:59.908Z] Host.Functions.GetExpiries
+[2025-12-24T20:18:59.909Z] Host.Functions.MarkRenewed
+[2025-12-24T20:18:59.909Z] Host.Functions.ProcessUpload
+[2025-12-24T20:18:59.909Z] Host.Functions.RenewExpiry
+[2025-12-24T20:18:59.909Z] Host.Functions.UpdateExpiry
+[2025-12-24T20:18:59.909Z] Host.Functions.UploadDocument
+[2025-12-24T20:18:59.909Z] 
+[2025-12-24T20:18:59.911Z] HttpOptions
+[2025-12-24T20:18:59.911Z] {
+[2025-12-24T20:18:59.911Z] Initializing function HTTP routes
+[2025-12-24T20:18:59.911Z] Mapped function route 'api/ConfirmExpiry' [post] to 'ConfirmExpiry'
+[2025-12-24T20:18:59.911Z]   "DynamicThrottlesEnabled": false,
+[2025-12-24T20:18:59.911Z] Mapped function route 'api/CreateSAS' [get,post] to 'CreateSAS'
+[2025-12-24T20:18:59.911Z] Mapped function route 'api/DeleteExpiry' [post] to 'DeleteExpiry'
+[2025-12-24T20:18:59.911Z] Mapped function route 'api/GetExpiries' [get] to 'GetExpiries'
+[2025-12-24T20:18:59.911Z]   "EnableChunkedRequestBinding": false,
+[2025-12-24T20:18:59.911Z]   "MaxConcurrentRequests": -1,
+[2025-12-24T20:18:59.911Z] Mapped function route 'api/MarkRenewed' [post] to 'MarkRenewed'
+[2025-12-24T20:18:59.912Z]   "MaxOutstandingRequests": -1,
+[2025-12-24T20:18:59.912Z] Mapped function route 'api/RenewExpiry' [post] to 'RenewExpiry'
+[2025-12-24T20:18:59.912Z] Mapped function route 'api/UpdateExpiry' [post] to 'UpdateExpiry'
+[2025-12-24T20:18:59.912Z]   "RoutePrefix": "api"
+[2025-12-24T20:18:59.912Z] Mapped function route 'api/UploadDocument' [post] to 'UploadDocument'
+[2025-12-24T20:18:59.912Z] }
+[2025-12-24T20:18:59.912Z] 
+[2025-12-24T20:18:59.912Z] Host initialized (37ms)
+[2025-12-24T20:19:00.065Z] The next 5 occurrences of the 'DailyReminder' schedule (Cron: '0 0 9 * * *') will be:
+[2025-12-24T20:19:00.065Z] 12/25/2025 09:00:00+04:00 (12/25/2025 05:00:00Z)
+[2025-12-24T20:19:00.065Z] 12/26/2025 09:00:00+04:00 (12/26/2025 05:00:00Z)
+[2025-12-24T20:19:00.065Z] 12/27/2025 09:00:00+04:00 (12/27/2025 05:00:00Z)
+[2025-12-24T20:19:00.065Z] 12/28/2025 09:00:00+04:00 (12/28/2025 05:00:00Z)
+[2025-12-24T20:19:00.065Z] 12/29/2025 09:00:00+04:00 (12/29/2025 05:00:00Z)
+[2025-12-24T20:19:00.065Z] 
+[2025-12-24T20:19:00.065Z] Host started (191ms)
+[2025-12-24T20:19:00.065Z] Job host started
+[2025-12-24T20:19:00.085Z] Host restarted.
+[2025-12-24T20:19:00.149Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionLoadRequest
+[2025-12-24T20:19:00.150Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionLoadRequest
+[2025-12-24T20:19:00.154Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionLoadRequest
+[2025-12-24T20:19:00.155Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionLoadRequest
+[2025-12-24T20:19:00.156Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionLoadRequest
+[2025-12-24T20:19:00.157Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionLoadRequest
+[2025-12-24T20:19:00.157Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionLoadRequest
+[2025-12-24T20:19:00.158Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionLoadRequest
+[2025-12-24T20:19:00.158Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionLoadRequest
+[2025-12-24T20:19:00.158Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionLoadRequest
+[2025-12-24T20:19:05.095Z] Host lock lease acquired by instance ID '000000000000000000000000C76C336E'.
+[2025-12-24T20:19:25.415Z] Executing HTTP request: {
+[2025-12-24T20:19:25.415Z]   "requestId": "8a8b0675-ff5b-4f39-b52b-2b2c7326e0c8",
+[2025-12-24T20:19:25.416Z]   "method": "GET",
+[2025-12-24T20:19:25.416Z]   "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+[2025-12-24T20:19:25.416Z]   "uri": "/api/GetExpiries"
+[2025-12-24T20:19:25.416Z] }
+[2025-12-24T20:19:25.421Z] Executing 'Functions.GetExpiries' (Reason='This function was programmatically called via the host APIs.', Id=f4097982-c7a3-4196-94b2-b06b7b6e4b3e)
+[2025-12-24T20:19:25.546Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionInvocationRequest with invocationId f4097982-c7a3-4196-94b2-b06b7b6e4b3e
+[2025-12-24T20:19:25.802Z] Executed 'Functions.GetExpiries' (Succeeded, Id=f4097982-c7a3-4196-94b2-b06b7b6e4b3e, Duration=382ms)
+[2025-12-24T20:19:25.802Z] Executed HTTP request: {
+[2025-12-24T20:19:25.803Z]   "requestId": "8a8b0675-ff5b-4f39-b52b-2b2c7326e0c8",
+[2025-12-24T20:19:25.803Z]   "identities": "(WebJobsAuthLevel:Admin)",
+[2025-12-24T20:19:25.803Z]   "status": "200",
+[2025-12-24T20:19:25.803Z]   "duration": "387"
+[2025-12-24T20:19:25.803Z] }
+[2025-12-25T05:33:50.009Z] Executing HTTP request: {
+[2025-12-25T05:33:50.009Z]   "requestId": "4fc3538e-08cf-4a8d-bd3b-c1b5903bb4bc",
+[2025-12-25T05:33:50.009Z]   "method": "POST",
+[2025-12-25T05:33:50.009Z]   "userAgent": "curl/8.5.0",
+[2025-12-25T05:33:50.009Z]   "uri": "/api/uploaddocument"
+[2025-12-25T05:33:50.009Z] }
+[2025-12-25T05:33:50.017Z] Executing 'Functions.UploadDocument' (Reason='This function was programmatically called via the host APIs.', Id=f0c89b7c-beea-41e0-8fff-75b3cdc0259f)
+[2025-12-25T05:33:50.052Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionInvocationRequest with invocationId f0c89b7c-beea-41e0-8fff-75b3cdc0259f
+[2025-12-25T05:33:52.342Z] Executed 'Functions.UploadDocument' (Succeeded, Id=f0c89b7c-beea-41e0-8fff-75b3cdc0259f, Duration=2325ms)
+[2025-12-25T05:33:52.343Z] Executed HTTP request: {
+[2025-12-25T05:33:52.343Z]   "requestId": "4fc3538e-08cf-4a8d-bd3b-c1b5903bb4bc",
+[2025-12-25T05:33:52.343Z]   "identities": "(WebJobsAuthLevel:Admin)",
+[2025-12-25T05:33:52.343Z]   "status": "200",
+[2025-12-25T05:33:52.343Z]   "duration": "2333"
+[2025-12-25T05:33:52.343Z] }
+[2025-12-25T05:35:09.881Z] Executing HTTP request: {
+[2025-12-25T05:35:09.882Z]   "requestId": "d66384ef-152d-4347-af9d-1a9ce6bc7530",
+[2025-12-25T05:35:09.882Z]   "method": "GET",
+[2025-12-25T05:35:09.882Z]   "userAgent": "curl/8.5.0",
+[2025-12-25T05:35:09.882Z]   "uri": "/api/getexpiries"
+[2025-12-25T05:35:09.882Z] }
+[2025-12-25T05:35:09.896Z] Executing 'Functions.GetExpiries' (Reason='This function was programmatically called via the host APIs.', Id=578203f1-9279-460b-bf1e-890a8efa7648)
+[2025-12-25T05:35:09.908Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionInvocationRequest with invocationId 578203f1-9279-460b-bf1e-890a8efa7648
+[2025-12-25T05:35:12.433Z] Executed 'Functions.GetExpiries' (Succeeded, Id=578203f1-9279-460b-bf1e-890a8efa7648, Duration=2539ms)
+[2025-12-25T05:35:12.435Z] Executed HTTP request: {
+[2025-12-25T05:35:12.435Z]   "requestId": "d66384ef-152d-4347-af9d-1a9ce6bc7530",
+[2025-12-25T05:35:12.435Z]   "identities": "(WebJobsAuthLevel:Admin)",
+[2025-12-25T05:35:12.435Z]   "status": "200",
+[2025-12-25T05:35:12.435Z]   "duration": "2554"
+[2025-12-25T05:35:12.436Z] }
+[2025-12-25T05:54:48.214Z] Executing HTTP request: {
+[2025-12-25T05:54:48.214Z]   "requestId": "41270622-e89d-4d56-a164-a0e8774ffee8",
+[2025-12-25T05:54:48.214Z]   "method": "POST",
+[2025-12-25T05:54:48.214Z]   "userAgent": "curl/8.5.0",
+[2025-12-25T05:54:48.214Z]   "uri": "/api/UploadDocument"
+[2025-12-25T05:54:48.215Z] }
+[2025-12-25T05:54:48.217Z] Executing 'Functions.UploadDocument' (Reason='This function was programmatically called via the host APIs.', Id=049b1549-2b24-45ba-ba3a-23074468f2cd)
+[2025-12-25T05:54:48.231Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionInvocationRequest with invocationId 049b1549-2b24-45ba-ba3a-23074468f2cd
+[2025-12-25T05:54:55.951Z] Executed 'Functions.UploadDocument' (Succeeded, Id=049b1549-2b24-45ba-ba3a-23074468f2cd, Duration=7734ms)
+[2025-12-25T05:54:55.951Z] Executed HTTP request: {
+[2025-12-25T05:54:55.951Z]   "requestId": "41270622-e89d-4d56-a164-a0e8774ffee8",
+[2025-12-25T05:54:55.951Z]   "identities": "(WebJobsAuthLevel:Admin)",
+[2025-12-25T05:54:55.951Z]   "status": "200",
+[2025-12-25T05:54:55.952Z]   "duration": "7737"
+[2025-12-25T05:54:55.952Z] }
+[2025-12-25T05:55:30.311Z] Executing HTTP request: {
+[2025-12-25T05:55:30.312Z]   "requestId": "be9c65fd-06d5-4067-ba6b-7920c270f7c6",
+[2025-12-25T05:55:30.312Z]   "method": "GET",
+[2025-12-25T05:55:30.312Z]   "userAgent": "curl/8.5.0",
+[2025-12-25T05:55:30.312Z]   "uri": "/api/GetExpiries"
+[2025-12-25T05:55:30.312Z] }
+[2025-12-25T05:55:30.313Z] Executing 'Functions.GetExpiries' (Reason='This function was programmatically called via the host APIs.', Id=bd2da329-d541-4e9c-aa07-d3c7f9f17a66)
+[2025-12-25T05:55:30.324Z] Worker 2fbaff20-4778-48a1-a426-86806ac8b576 received FunctionInvocationRequest with invocationId bd2da329-d541-4e9c-aa07-d3c7f9f17a66
+[2025-12-25T05:55:30.364Z] Executed 'Functions.GetExpiries' (Succeeded, Id=bd2da329-d541-4e9c-aa07-d3c7f9f17a66, Duration=50ms)
+[2025-12-25T05:55:30.365Z] Executed HTTP request: {
+[2025-12-25T05:55:30.365Z]   "requestId": "be9c65fd-06d5-4067-ba6b-7920c270f7c6",
+[2025-12-25T05:55:30.365Z]   "identities": "(WebJobsAuthLevel:Admin)",
+[2025-12-25T05:55:30.365Z]   "status": "200",
+[2025-12-25T05:55:30.366Z]   "duration": "53"
+[2025-12-25T05:55:30.366Z] }
+[2025-12-25T06:01:18.099Z] Executing HTTP request: {
+[2025-12-25T06:01:18.099Z]   "requestId": "2624d3d8-c5ef-48b4-a3e6-0c1066e04341",
+[2025-12-25T06:01:18.099Z]   "method": "GET",
+[2025-12-25T06:01:18.099Z]   "userAgent": "curl/8.5.0",
+[2025-12-25T06:01:18.099Z]   "uri": "/admin/functions"
+[2025-12-25T06:01:18.100Z] }
+[2025-12-25T06:01:18.362Z] Executed HTTP request: {
+[2025-12-25T06:01:18.363Z]   "requestId": "2624d3d8-c5ef-48b4-a3e6-0c1066e04341",
+[2025-12-25T06:01:18.363Z]   "identities": "(WebJobsAuthLevel:Admin)",
+[2025-12-25T06:01:18.363Z]   "status": "200",
+[2025-12-25T06:01:18.363Z]   "duration": "263"
+[2025-12-25T06:01:18.363Z] }

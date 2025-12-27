@@ -1,0 +1,11 @@
+
+{
+  "name": "expiry-minder-api",
+  "version": "1.0.0",
+  "dependencies": {
+    "@azure/data-tables": "^13.2.2",
+    "@azure/storage-blob": "^12.17.0",
+    "@azure/communication-email": "^1.0.0",
+    "uuid": "^9.0.1"
+  }
+}
