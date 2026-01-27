@@ -8,32 +8,12 @@ reliability, and automation.
 
 ------------------------------------------------------------------------
 
-## Table of Contents
-
--   [Project Overview](#project-overview)
--   [Features](#features)
--   [Tech Stack](#tech-stack)
--   [Architecture](#architecture)
--   [Prerequisites](#prerequisites)
--   [Installation](#installation)
--   [Local Setup](#local-setup)
--   [Environment Configuration](#environment-configuration)
--   [Running the Application](#running-the-application)
--   [Deployment on Azure](#deployment-on-azure)
--   [Testing](#testing)
--   [Folder Structure](#folder-structure)
--   [Future Improvements](#future-improvements)
--   [License](#license)
-
-------------------------------------------------------------------------
-
 ## Project Overview
 
 Expiry Minder allows users to upload documents such as licenses,
 contracts, certificates, and other time-sensitive documents. Using Azure
 AI Document Intelligence, it extracts expiry dates, securely stores
-document metadata, and automatically sends reminders via email and SMS
-before the expiry date.
+document metadata.
 
 This system minimizes human dependency for tracking document validity
 and ensures users never miss important deadlines.
@@ -44,8 +24,6 @@ and ensures users never miss important deadlines.
 
 -   **Document Upload & OCR** -- Automatic expiry date extraction from
     PDFs and images.
--   **Automated Notifications** -- Email and SMS reminders using Azure
-    Communication Services.
 -   **Serverless Backend** -- Azure Functions (Node.js) for scalable
     event-driven processing.
 -   **Cloud Storage** -- Azure Blob Storage for secure document storage.
@@ -63,8 +41,7 @@ and ensures users never miss important deadlines.
   Backend         Azure Functions (Node.js)
   OCR & AI        Azure AI Document Intelligence
   Storage         Azure Blob Storage, Azure Table Storage
-  Notifications   Azure Communication Services (Email & SMS)
-
+  
 ------------------------------------------------------------------------
 
 ## Architecture
@@ -76,9 +53,7 @@ and ensures users never miss important deadlines.
     [Static Web App]
        â†“
     [Azure Blob Storage] â†’ [Azure Function] â†’ [Azure Table Storage]
-                                 â†“
-                    [Azure Communication Services] â†’ [Email / SMS]
-
+                               
 ------------------------------------------------------------------------
 
 ## Prerequisites
@@ -190,11 +165,6 @@ Frontend URL:
 
     http://localhost:5173
 
-### 3. Test Upload
-
-Upload a document â†’ verify extracted expiry date â†’ check email/SMS
-alerts.
-
 ------------------------------------------------------------------------
 
 ## Deployment on Azure
@@ -205,50 +175,10 @@ alerts.
 -   Azure Function App
 -   Azure Storage Account (Blob + Table)
 -   Azure AI Document Intelligence
--   Azure Communication Services
 
 ### 2. Connect GitHub Repository
 
 Enable CI/CD for frontend and backend deployment.
-
-### 3. Configure Environment Variables
-
-Azure Portal â†’ Function App â†’ Configuration â†’ Add environment variables
-from `local.settings.json`.
-
-### 4. Test Live Deployment
-
-Upload document â†’ verify reminders â†’ check table data.
-
-------------------------------------------------------------------------
-
-## Folder Structure
-
-    expiry-minder/
-    â”‚
-    â”œâ”€ api/                 # Azure Functions backend
-    â”‚   â”œâ”€ index.js
-    â”‚   â”œâ”€ package.json
-    â”‚   â””â”€ local.settings.json
-    â”‚
-    â”œâ”€ web/                 # Frontend
-    â”‚   â”œâ”€ src/
-    â”‚   â”‚   â”œâ”€ components/
-    â”‚   â”‚   â”œâ”€ pages/
-    â”‚   â”‚   â””â”€ App.js
-    â”‚   â”œâ”€ package.json
-    â”‚   â””â”€ vite.config.js
-    â”‚
-    â”œâ”€ README.md
-    â””â”€ .gitignore
-
-------------------------------------------------------------------------
-
-## Testing
-
--   Unit testing using Jest.
--   Upload document â†’ verify expiry extraction â†’ confirm email/SMS
-    reminders.
 
 ------------------------------------------------------------------------
 
@@ -264,6 +194,4 @@ Upload document â†’ verify reminders â†’ check table data.
 
 ## License
 
-This project is licensed under the MIT License. See the `LICENSE` file
-for details.
-
+This project is licensed under the MIT License. 
