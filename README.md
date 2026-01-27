@@ -1,22 +1,46 @@
-
 # Expiry Minder (Azure-First Serverless App)
 
-End-to-end production-ready application to detect expiry dates from documents
-and remind users before expiry.
+Expiry Minder is a serverless application that automatically detects expiry dates from documents and sends reminders to users before the expiry. The app leverages Azure’s serverless ecosystem to provide a fully scalable and automated solution.
+
+## Project Overview
+
+Expiry Minder allows users to upload documents such as licenses, contracts, certificates, and other time-sensitive documents. It extracts expiry dates and stores the data in Azure Table Storage. Users receive automatic reminders via email or SMS using Azure Communication Services.
+
+## Features
+
+- **Document Upload**: Upload documents and automatically detect expiry dates.  
+- **Automated Notifications**: Send reminders via Email and SMS.  
+- **Serverless Backend**: Built with Azure Functions (Node.js) for scalability.  
+- **Cloud Storage**: Upload documents to Azure Blob Storage.  
+- **Database**: Store document metadata and expiry dates in Azure Table Storage.  
+- **Dashboard**: Simple frontend to upload documents and view upcoming expiries.  
 
 ## Tech Stack
-- Azure Static Web Apps (Frontend)
-- Azure Functions (Node.js Backend)
-- Azure Blob Storage
-- Azure Table Storage
-- Azure AI Document Intelligence (OCR)
-- Azure Communication Services (Email/SMS)
 
-## Run Locally
-1. Install Node.js 18+, Azure Functions Core Tools
-2. cd api && npm install
-3. func start
-4. cd web && npm install && npm run dev
+| Layer          | Technology |
+|----------------|------------|
+| Frontend       | Azure Static Web Apps, HTML, CSS, JS |
+| Backend        | Azure Functions (Node.js) |
+| Storage        | Azure Blob Storage, Azure Table Storage |
 
-## Environment
-Configure `api/local.settings.json`
+
+## Prerequisites
+
+- Node.js 18+  
+- npm (comes with Node.js)  
+- Azure CLI  
+- Azure Functions Core Tools  
+- Git (optional, for cloning the repository)  
+- Azure Subscription  
+
+## Installation
+
+1. **Install Node.js & npm**  
+   Download: [https://nodejs.org/](https://nodejs.org/)  
+   Verify:
+   ```cmd
+   node -v
+   npm -v
+
+
+
