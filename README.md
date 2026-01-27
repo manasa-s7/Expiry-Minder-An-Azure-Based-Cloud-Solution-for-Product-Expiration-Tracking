@@ -41,6 +41,21 @@ Expiry Minder allows users to upload documents such as licenses, contracts, cert
    ```cmd
    node -v
    npm -v
+### Install Azure CLI
+
+Download: [Install Guide](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli)
+
+Verify installation:
+
+```cmd
+az version
+az login
+
+### Install Azure Functions Core Tools
+
+```cmd
+npm install -g azure-functions-core-tools@4 --unsafe-perm true
+
 
 
 
